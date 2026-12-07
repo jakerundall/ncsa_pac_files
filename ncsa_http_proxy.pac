@@ -123,6 +123,8 @@ function FindProxyForURL(url, host) {
         return cerberus_bastion_proxy;
     if ( host == "mgblaze.ncsa.illinois.edu" )
         return cerberus_bastion_proxy;
+    if ( host == "jira.ncsa.illinois.edu" )
+        return cerberus_bastion_proxy;
     if ( host == "jira-old.ncsa.illinois.edu" )
         return cerberus_bastion_proxy;
     if ( host == "dt-pve1.delta.internal.ncsa.edu" )
@@ -394,21 +396,21 @@ function FindProxyForURL(url, host) {
                 "start": "141.142.140.219",
                 "netmask": "255.255.255.255"
         },
-        {
-                "name": "dt-svc-llmaas02",
-                "start": "141.142.140.224",
-                "netmask": "255.255.255.255"
-        },
+//        {
+//                "name": "dt-svc-llmaas02",
+//                "start": "141.142.140.224",
+//                "netmask": "255.255.255.255"
+//        },
         {
                 "name": "dtai-svc-llmaas01",
                 "start": "141.142.140.222",
                 "netmask": "255.255.255.255"
         },
-        {
-                "name": "dtai-svc-llmaas02",
-                "start": "141.142.140.225",
-                "netmask": "255.255.255.255"
-        },
+//        {
+//                "name": "dtai-svc-llmaas02",
+//                "start": "141.142.140.225",
+//                "netmask": "255.255.255.255"
+//        },
     ];
 
     for (var i = 0; i < cerberus_bastion_subnets.length; i++)
