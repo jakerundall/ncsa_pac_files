@@ -486,6 +486,9 @@ function FindProxyForURL(url, host) {
 		return ache_bastion_proxy;
     }
 
+    if ( host == "ache-git.ncsa.illinois.edu" )
+        return ache_bastion_proxy;
+
     // Magnus
     var mgadm_proxy = "SOCKS 127.0.0.1:8111";
 // 172.31.1.0/24 - VLAN ???? (IPMI)
